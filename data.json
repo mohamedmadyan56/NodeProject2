@@ -1,0 +1,47 @@
+[
+  {
+    "id": 0,
+    "productName": "MacBook Pro M3",
+    "image": "💻",
+    "price": "1999",
+    "cpu": "Apple M3 Pro",
+    "storage": "512GB SSD",
+    "description": "The ultimate professional laptop with extreme performance and long battery life."
+  },
+  {
+    "id": 1,
+    "productName": "iPhone 15 Pro",
+    "image": "📱",
+    "price": "999",
+    "cpu": "A17 Pro chip",
+    "storage": "128GB",
+    "description": "Titanium design, the most powerful iPhone camera system ever."
+  },
+  {
+    "id": 2,
+    "productName": "AirPods Max",
+    "image": "🎧",
+    "price": "549",
+    "cpu": "Apple H1 Chip",
+    "storage": "N/A",
+    "description": "High-fidelity audio with active noise cancellation for an immersive listening experience."
+  },
+  {
+    "id": 3,
+    "productName": "Mechanical Keyboard",
+    "image": "⌨️",
+    "price": "150",
+    "cpu": "N/A",
+    "storage": "N/A",
+    "description": "RGB backlit mechanical keyboard with blue switches for a tactile typing feel."
+  },
+  {
+    "id": 4,
+    "productName": "Gaming Mouse",
+    "image": "🖱️",
+    "price": "80",
+    "cpu": "N/A",
+    "storage": "N/A",
+    "description": "High-precision optical sensor with customizable DPI settings and ergonomic design."
+  }
+]
